@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rusthicrush.github.io/HMS-Reveal/sitemap.xml
+Sitemap: https://hussain-makki-shumsudeen.github.io/HMS-Reveal/sitemap.xml
